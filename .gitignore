@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+packages/*/node_modules/
+
+# build output
+packages/*/dist/
+coverage/
+
+# env files
+.env
+.env.local
+.env.*
+!.env.example
+
+# logs / OS
+*.log
+.DS_Store
+
+# generated docs artifacts
+README.html
+packages/web/public/readme.html

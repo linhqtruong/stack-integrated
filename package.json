@@ -1,0 +1,15 @@
+{
+  "name": "stack-integrated-swapi-challenge",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev -w @stack/api\" \"npm run dev -w @stack/web\"",
+    "build": "npm run build -w @stack/api && npm run build -w @stack/web",
+    "test": "npm run test -w @stack/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
